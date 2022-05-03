@@ -1,5 +1,6 @@
 # Table Of Content
-[What is wiki used for](What-is-wiki-used-for)
+[What is wiki used for](#What-is-wiki-used-for)
+[Adding an image to the wiki markdown](#Adding-an-image-to-the-wiki-markdown)
 
 ## What is wiki used for
 Wiki is used to write markdown content on GitHub.
